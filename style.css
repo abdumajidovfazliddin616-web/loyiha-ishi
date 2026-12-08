@@ -1,0 +1,286 @@
+*{
+    padding:0;
+    margin:0 auto;
+    box-sizing:border-box;
+}
+
+body{
+    background-color: #0b1b33;
+}
+
+.span-p{
+ color:greenyellow;
+}
+
+
+.main {
+min-height: 550px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 60px 8%;
+gap: 50px;
+}
+
+.main-content {
+max-width: 550px;
+color: white;
+}
+
+.main-content h1 {
+font-size: 42px;
+margin-bottom: 20px;
+}
+
+.main-content p {
+font-size: 22px;
+line-height: 1.6;
+margin-bottom: 30px;
+}
+
+.main-btn {
+display: inline-block;
+padding: 13px 30px;
+background: linear-gradient(90deg, #3523d6, #00ffcc);
+color: white;
+text-decoration: none;
+border-radius: 12px;
+box-shadow: 0 0 20px #00d9ff;
+transition: 0.3s;
+}
+
+.main-btn:hover {
+transform: scale(1.08);
+}
+
+.main-image {
+width: 300px;
+height: 300px;
+border-radius: 50%;
+border: 4px solid #00eaff;
+box-shadow: 0 0 25px #00eaff;
+overflow: hidden;
+flex-shrink: 0;
+}
+
+.main-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+/* Telefon uchun */
+@media (max-width: 768px) {
+.main {
+flex-direction: column-reverse;
+text-align: center;
+padding: 50px 20px;
+}
+
+.main-image {
+width: 230px;
+height: 230px;
+}
+
+.main-content h1 {
+font-size: 30px;
+}
+
+.main-content p {
+font-size: 18px;
+}
+}
+
+
+.main-h1{
+    color: rgb(0, 247, 255);
+    text-align: center;
+    font-size:50px ;
+    margin-top: 50px;
+}
+
+
+.family {
+text-align: center;
+padding: 80px 20px;
+}
+
+.family h1 {
+font-size: 38px;
+color: #65f5ff;
+margin-bottom: 15px;
+}
+
+.family > p {
+margin-bottom: 60px;
+color: #ddd;
+}
+
+.cards {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 40px;
+flex-wrap: wrap;
+}
+
+.card {
+width: 260px;
+padding: 10px;
+border: 2px solid #36eaff;
+border-radius: 20px;
+
+background: rgba(255,255,255,0.08);
+
+box-shadow: 0 0 15px #006eff;
+
+transition: 0.4s;
+}
+
+.card:hover {
+transform: translateY(-12px);
+box-shadow: 0 0 30px #00eaff;
+border-color: white;
+}
+
+.card img {
+width: 100%;
+height: 280px;
+object-fit: cover;
+
+border-radius: 14px;
+border: 2px solid #8befff;
+}
+
+.info {
+padding: 18px 5px;
+}
+
+.info h2 {
+font-size: 19px;
+color: #65f5ff;
+margin-bottom: 15px;
+}
+
+.info p {
+font-size: 14px;
+margin: 10px 0;
+color: white;
+}
+
+.info span {
+display: block;
+margin-top: 15px;
+color: #ff80bc;
+font-weight: bold;
+}
+
+.menu-container {
+display: flex;
+justify-content: center;
+gap: 30px;
+padding: 20px;
+}
+
+.menu {
+color: white;
+background: #09245e;
+padding: 12px 28px;
+border: 1px solid #00d9ff;
+border-radius: 10px;
+text-decoration: none;
+font-weight: bold;
+transition: 0.4s;
+}
+
+.menu:hover {
+background: #00cfff;
+color: #001333;
+transform: translateY(-7px) scale(1.08);
+box-shadow: 0 0 15px #00d9ff,
+0 0 30px #00d9ff;
+}
+
+.header {
+width: 100%;
+padding: 25px 5%;
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+/* LOGO */
+
+.logo {
+color: white;
+font-size: 30px;
+font-weight: bold;
+cursor: pointer;
+position: relative;
+}
+
+
+
+/* LOGO TAGIDAGI CHIZIQ */
+
+.logo::after {
+content: "";
+position: absolute;
+left: 0;
+bottom: -7px;
+
+width: 0;
+height: 3px;
+background: #00eaff;
+
+box-shadow: 0 0 10px #00eaff,
+0 0 20px #00eaff,
+0 0 30px #008cff;
+
+transition: 0.4s;
+border-radius:20px;
+}
+
+.logo:hover::after {
+width: 100%;
+}
+
+/* MENU */
+
+.navbar {
+display: flex;
+gap: 20px;
+}
+
+.navbar a {
+position: relative;
+
+text-decoration: none;
+color: white;
+
+font-size: 17px;
+font-weight: bold;
+
+padding: 12px 25px;
+
+border: 1px solid transparent;
+
+transition: 0.4s;
+}
+
+/* CHIROYLI HOVER */
+
+.navbar a:hover {
+color: #00eaff;
+
+border: 1px solid #00eaff;
+
+background: rgba(0, 234, 255, 0.08);
+
+box-shadow:
+0 0 10px #00eaff,
+inset 0 0 10px rgba(0, 234, 255, 0.15);
+
+transform: translateY(-4px);
+}
